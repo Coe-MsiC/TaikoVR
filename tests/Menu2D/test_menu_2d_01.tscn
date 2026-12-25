@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://ofr0di477p78"]
+
+[ext_resource type="Script" uid="uid://dpj1baa0387uq" path="res://tests/Menu2D/Cookie.gd" id="1_02plk"]
+[ext_resource type="AudioStream" uid="uid://l4xcmv18ldj2" path="res://resources/sfx/pulse.ogg" id="2_uayl4"]
+[ext_resource type="AudioStream" uid="uid://ci6deerqq26wd" path="res://resources/tracks/main_theme.ogg" id="3_uayl4"]
+
+[node name="TestMenu2D01" type="Node2D" unique_id=1713809504]
+
+[node name="ItemList" type="ItemList" parent="." unique_id=1445375835 node_paths=PackedStringArray("music_player")]
+custom_minimum_size = Vector2(200, 200)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 556.0
+offset_top = 258.0
+offset_right = 656.0
+offset_bottom = 358.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_sounds/item_hovered_sound = ExtResource("2_uayl4")
+allow_reselect = true
+allow_rmb_select = true
+item_count = 4
+item_0/text = "Settings"
+item_1/text = "Play"
+item_2/text = "Edit"
+item_2/disabled = true
+item_3/text = "Exit"
+script = ExtResource("1_02plk")
+music_player = NodePath("MusicPlayer")
+
+[node name="PulsePlayer" type="AudioStreamPlayer" parent="ItemList" unique_id=1289527106]
+stream = ExtResource("2_uayl4")
+bus = &"SFX"
+
+[node name="MusicPlayer" type="AudioStreamPlayer" parent="ItemList" unique_id=72197149]
+stream = ExtResource("3_uayl4")
+autoplay = true
+bus = &"Music"

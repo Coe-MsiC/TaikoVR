@@ -1,0 +1,65 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="TaikoVR"
+config/version="2026.r001s"
+run/main_scene="uid://hsltxhkly52w"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="TaikoVR"
+config/features=PackedStringArray("4.8", "Mobile")
+boot_splash/show_image=false
+boot_splash/use_filter=false
+config/icon="uid://dvgwihjx23rm1"
+
+[audio]
+
+driver/output_latency=10
+driver/mix_rate=48000
+
+[autoload]
+
+XRToolsUserSettings="*res://addons/godot-xr-tools/user_settings/user_settings.gd"
+XRToolsRumbleManager="*res://addons/godot-xr-tools/rumble/rumble_manager.gd"
+
+[display]
+
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/godot-xr-tools/plugin.cfg")
+
+[gui]
+
+common/auto_focus_strategy=1
+
+[input_devices]
+
+joypads/ignore_joypad_on_unfocused_application=true
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+rendering_device/driver.windows="d3d12"
+renderer/rendering_method="mobile"
+lights_and_shadows/multi_bounce_occlusion/enabled=true
+
+[xr]
+
+openxr/enabled=true
+openxr/foveation_eye_tracked=false
+openxr/startup_alert=false
+shaders/enabled=true

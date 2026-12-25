@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://hsltxhkly52w"]
+
+[ext_resource type="Script" uid="uid://c2k6ppeim55kr" path="res://Scripts/Updater.gd" id="1_jjehg"]
+[ext_resource type="AudioStream" uid="uid://e1jrxdeh5d6j" path="res://resources/sfx/welcome.ogg" id="2_jjehg"]
+[ext_resource type="Script" uid="uid://cyngeyio848hu" path="res://Scripts/readVersionNumberLabel.gd" id="3_jjehg"]
+
+[node name="Node3D" type="Node3D" unique_id=825888463]
+script = ExtResource("1_jjehg")
+next_scene_path = "uid://blqn044s0h72b"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=845663251]
+stream = ExtResource("2_jjehg")
+autoplay = true
+
+[node name="XROrigin3D" type="XROrigin3D" parent="." unique_id=534767802]
+
+[node name="XRCamera3D" type="XRCamera3D" parent="XROrigin3D" unique_id=1807648451]
+current = true
+
+[node name="Label3D" type="Label3D" parent="." unique_id=961153353]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5007081, -1.2464186)
+text = "0000.r000"
+script = ExtResource("3_jjehg")

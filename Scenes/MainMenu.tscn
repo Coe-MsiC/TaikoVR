@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://blqn044s0h72b"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_bnhvo"]
+
+[node name="MainMenu" type="Node3D" unique_id=1308213079]
+
+[node name="XROrigin3D" type="XROrigin3D" parent="." unique_id=599735402]
+
+[node name="XRCamera3D" type="XRCamera3D" parent="XROrigin3D" unique_id=1800579939]
+current = true
+
+[node name="LeftController" type="XRController3D" parent="XROrigin3D" unique_id=776743985]
+tracker = &"left_hand"
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="XROrigin3D/LeftController" unique_id=343015741]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)
+mesh = SubResource("CapsuleMesh_bnhvo")
+
+[node name="RightController" type="XRController3D" parent="XROrigin3D" unique_id=432194774]
+tracker = &"right_hand"
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="XROrigin3D/RightController" unique_id=778343162]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)
+mesh = SubResource("CapsuleMesh_bnhvo")
